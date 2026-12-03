@@ -1,7 +1,7 @@
 const path = require('path');
 module.exports = {
     development: {
-        sitename: 'Numb Thumbz [Development]',
+        sitename: 'Harry and Hermione [Development]',
         data: {
             gamers: path.join(__dirname, 'data/gamers.json'),
             feedback: path.join(__dirname, 'data/feedback.json'),
@@ -13,7 +13,7 @@ module.exports = {
 
     },
     production: {
-        sitename: 'Numb Thumbz',
+        sitename: 'Harry and Hermione',
         data: {
             gamers: path.join(__dirname, 'data/gamers.json'),
             feedback: path.join(__dirname, 'data/feedback.json'),
