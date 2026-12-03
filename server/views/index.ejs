@@ -3,30 +3,25 @@
 <%#/Import the header%>
 
 <section class="vows">
-  <img class="hero-bg img-fluid w-100" src="../images/misc/hero3.jpg" alt="" width="1800" height="1200" loading="eager">
+  <img class="hero-bg img-fluid w-100" src="../images/frontpage/hero.jpg" alt="" width="1800" height="1200" loading="eager">
   <div class="vows-inner">
-    <p class="vows-rule mb-5">Welcome To</p>
-    <h1 class="names mb-5">Harry<br>&amp;<br>Hermione</h1>
+    <p class="vows-rule">Welcome To</p>
+    <h1 class="names">Harry<br>&amp;<br>Hermione</h1>
     <p class="fs-lg mb-6" style="opacity:.9">The Ship That Keeps On Sailing</p>
-
-
-
     <a class="btn btn-solid theme-primary btn-lg mt-6" href="#about">Begin</a>
   </div>
 </section>
 
 <main id="main">
-
-  <!-- Story -->
   <section class="section" id="story">
     <div class="container">
       <div class="row g-7 align-items-center">
         <div class="lg:col-6">
-          <div class="ph ph-3x4"><img src="img/story.jpg" alt="Rowan and Jae" width="700" height="933" loading="lazy"></div>
+          <div class="ph ph-3x4"><img src="../images/frontpage/about.jpg" alt="About Us" width="700" height="933" loading="lazy"></div>
         </div>
         <div class="lg:col-6">
-          <p class="eyebrow-rule mb-4">How we got here</p>
-          <h2 class="display-serif section-title fs-4xl mb-5">Eleven years, one very slow decision</h2>
+          <p class="eyebrow-rule mb-4">About Us</p>
+          <h2 class="display-serif section-title fs-4xl mb-5">Thirty years, one very long dedication</h2>
           <p class="fg-2 mb-5">
             We met in 2016 queuing for a fire door at a gig neither of us
             especially wanted to be at. Jae was holding two coats. Rowan was
@@ -47,6 +42,52 @@
     </div>
   </section>
 
+
+  <section class="section bg-2" id="day">
+    <div class="container">
+      <div class="row g-7">
+        <div class="lg:col-12">
+          <p class="eyebrow-rule mb-4">Fanart</p>
+          <h2 class="display-serif section-title fs-4xl mb-5">Saturday,<br>from one</h2>
+          <p class="fg-2 mb-0">
+            Hardcastle Barn, Midgehole Road, Hebden Bridge HX7 7AA. Parking on
+            site, and the last bus back into town is at 23:40.
+          </p><br>
+          <video width="100%" autoplay="true" muted="true" loop="true" poster="">
+            <source src="../images/frontpage/hero.mp4" type="video/webm">
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <%#List of Gamers%>
+    <section class="section" id="story">
+    <div class="container">
+      <p class="eyebrow-rule mb-4">Writers</p>
+      <h2 class="display-serif section-title fs-4xl mb-5">All,<br>the writers</h2>
+      <p class="fg-2 mb-0">
+        Hardcastle Barn, Midgehole Road, Hebden Bridge HX7 7AA. Parking on
+        site, and the last bus back into town is at 23:40.
+      </p><br>
+      <div class="row g-7 align-items-center">
+      <%# Gamers List Loop %>
+        <% gamerslist.forEach(function(item) { %>
+        <div class="lg:col-3">
+          <div class="ph ph-3x4"><img src="./images/gamers/<%= item.shortname %>.jpg" alt="Photo of <%= item.shortname %>" class="img-fluid" width="700" height="933" loading="lazy"></div>
+          <p class="eyebrow-rule mb-4">
+            AKA
+            <a href="/gamers/<%= item.shortname %>#gamerdetails"><%= item.name %></a>
+          </p>
+          <h2 class="display-serif section-title fs-3xl mb-5"><%= item.title %></h2>
+
+        </div>
+        <%  }); %>
+      <%# /Gamers List Loop %>
+      </div>
+    </div>
+  </section>
+  <%#/List of Gamers%>
 
 
 <section class="about clearfix" id="about">
@@ -99,7 +140,7 @@
             
       <div class="col-6">
         <div class="pixgrid clearfix zoom">
-                <a href="/review/<%= boxart[i] %>#reviewdetails"><img class="w-100" src="/images/boxart/<%= boxart[i] %>_tn.jpg"></a>
+                <a href="/review/<%= boxart[i] %>#reviewdetails"><img class="w-100 img-fluid" src="/images/boxart/<%= boxart[i] %>_tn.jpg"></a>
                 </div>
               </div>
         <%}%>
@@ -115,32 +156,7 @@
 
 
 
-  <%#List of Gamers%>
-  <section class="gamers  clearfix" id="gamers">
-    <div class="container">
-      <h1>Gamers</h1> <hr />
-      <div class="row">
-      <%# Gamers List Loop %>
-        <% gamerslist.forEach(function(item) { %>
-        <div class="col-sm-3 text-center my-3">
-          <h3><%= item.title %></h3>
-          <h5> AKA
-            <a href="/gamers/<%= item.shortname %>#gamerdetails"><%= item.name %></a>
-          </h5>
-          <p>
-            <a href="/gamers/<%= item.shortname %>#gamerdetails">
-              <img class="w-100 " src="./images/gamers/<%= item.shortname %>.jpg" alt="Photo of <%= item.shortname %>">
-            </a>
-            </a>
-            </a>
-          </p>
-        </div>
-        <%  }); %>
-      <%# /Gamers List Loop %>
-      </div>
-    </div>
-  </section>
-  <%#/List of Gamers%>
+
 
 </main>
 
