@@ -2,16 +2,15 @@ const express = require('express');
 const router = express.Router();
 
 module.exports = (param) => {
+    const { galleryService } = param;
 
-    const { galleryService } = param; 
+    router.get('/', async (req, res, next) => {
+        const gallerylist = await galleryService.getList();
 
-    router.get('/', async(req, res, next) => {
-
-
-        const galleryslist = await galleryService.getList();
-        const allScreenshot = await galleryService.getAllScreenshot();
-        return res.render('gallery', {page: 'Gallery', galleryslist, screenshot: allScreenshot});
-
+        return res.render('fanart/gallery/index', {
+            page: 'Gallery',
+            gallerylist
+        });
     });
 
  
@@ -20,14 +19,14 @@ module.exports = (param) => {
         try {
             const promises = []; 
             promises.push(galleryService.getGallery(req.params.name)); 
-            promises.push(galleryService.getScreenshotForGallery(req.params.name));
+            promises.push(galleryService.getScreenshotForGallery(req.params.name)); 
             const result = await Promise.all(promises) 
 
             if(!result[0]){
                 return next();
             }
 
-            return res.render('galleryDetail', {
+            return res.render('fanart/gallery/galleryDetails', {
                 page: req.params.name, 
                 gallery: result[0],
                 screenshot: result[1],

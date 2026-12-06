@@ -5,27 +5,44 @@ const bodyParser = require('body-parser');
 
 const createErrors = require('http-errors');
 const routes = require('./routes/routes');
-const configs = require('./config'); //Loads the config data
+const configs = require('./config'); 
 
+const AboutService = require('./services/AboutService'); 
+const BlogService = require('./services/BlogService'); 
 
-const GamerService = require('./services/GamerService');  //Loads the gamer services module
-const FeedbackService = require('./services/FeedbackService');  //Loads the feedback services module
-const ReviewService = require('./services/ReviewService'); //Loads the review services module
-const GotyService = require('./services/GotyService'); //Loads the goty services module
-const GalleryService = require('./services/GalleryService'); //Loads the gallery services module
-const PersonaliseService = require('./services/PersonaliseService'); //Loads the personalise services module
+const FanartService = require('./services/FanartService');  
+const ArtistsService = require('./services/ArtistsService');  
+const GalleryService = require('./services/GalleryService');
+
+const FanfictionService = require('./services/FanfictionService');
+const WritersService = require('./services/WritersService');  
+const ArchivesService = require('./services/ArchivesService');  
+
+const FeedbackService = require('./services/FeedbackService');  
+
+const QuotesService = require('./services/QuotesService');  
+
 
 
 const app = express(); 
-const config = configs[app.get('env')]; //Loads the config for production or development depending on the env
+const config = configs[app.get('env')]; 
 
 
-const reviewService = new ReviewService(config.data.review); //Creates a new services and passes in the url for the data from the config
-const gamerService = new GamerService(config.data.gamers); //Creates a new services and passes in the url for the data from the config
-const feedbackService = new FeedbackService(config.data.feedback); //Creates a new services and passes in the url for the data from the config
-const gotyService = new GotyService(config.data.goty); //Creates a new services and passes in the url for the data from the config
-const galleryService = new GalleryService(config.data.gallery); //Creates a new services and passes in the url for the data from the config
-const personaliseService = new PersonaliseService(config.data.users); //Creates a new services and passes in the url for the data from the config
+const aboutService = new AboutService(config.data.about); 
+const blogService = new BlogService(config.data.blog); 
+
+const fanartService = new FanartService(config.data.fanart); 
+const artistsService = new ArtistsService(config.data.artists); 
+const galleryService = new GalleryService(config.data.gallery); 
+
+
+const fanfictionService = new FanfictionService(config.data.fanfiction); 
+const writersService = new WritersService(config.data.writers); 
+const archivesService = new ArchivesService(config.data.archives); 
+
+const feedbackService = new FeedbackService(config.data.feedback); 
+
+const quotesService = new QuotesService(config.data.quotes); 
 
 
 app.set('view engine', 'ejs');
@@ -41,25 +58,28 @@ app.use(bodyParser.urlencoded({extended: true}));
 app.get('/favicon.ico', (req, res, next) => {
     return res.sendStatus(204); 
 });
-//Gets the gamers names for the menu
+
 app.use(async (req, res, next) => {
     try {
-        const names = await gamerService.getNames();
-        res.locals.gamerNames = names;
+        const names = await writersService.getNames();
+        res.locals.writersNames = names;
         return next();
     }catch(err){
         return next(err);
     }
 });
 
-//Passes the services as a param to the routes
 app.use('/', routes({
-    gamerService: gamerService,
+    aboutService: aboutService,
+    blogService: blogService,
+    fanartService: fanartService,
+    artistsService: artistsService,
+    galleryService: galleryService,
+    fanfictionService: fanfictionService,
+    writersService: writersService,
+    archivesService: archivesService,
     feedbackService: feedbackService,
-    reviewService: reviewService,
-    gotyService: gotyService,
-    personaliseService: personaliseService,
-    galleryService: galleryService
+    quotesService: quotesService
 }));
 
 
@@ -79,7 +99,7 @@ app.use((err, req, res, next) => {
 
 // app.listen(process.env.PORT) // Listens to the PORT environment - this is for deployment mode only
 // Listens on port 3000
-app.listen(3000) 
+app.listen(3001) 
 
 module.export = app; // Exports the app instance so that it can be accessed by other scripts
 

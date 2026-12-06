@@ -1,0 +1,50 @@
+<%#Import the header%>
+<%- include('../templates/header'); -%>
+<%#/Import the header%>
+
+<div class="sub-head">
+  <div class="container">
+    <nav aria-label="Breadcrumb" class="mb-4">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a class="breadcrumb-link" href="/">Harry &amp; Hermione</a></li>
+        &middot;
+        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/search">Search</a></li>
+      </ol>
+    </nav>
+    <p class="eyebrow-rule mb-4">Search Page</p>
+    <h1 class="display-serif fs-5xl mb-4">Search Results</h1>
+
+  </div>
+</div>
+
+<main id="main">
+  <section class="section">
+    <div class="container">
+      <div class="row g-7">
+        <div class="lg:col-7">
+          <div class="prose">
+            <% if(results && results.length > 0){ %>
+            <h2 class="display-serif section-title fs-2xl mb-4">
+                Found <%= results.length %> result(s)
+            </h2>
+            <% results.forEach(result => { %>
+            <a href="<%= result.url %>">
+            <div class="spec-row"><span class="fg-3 fs-sm"><%= result.title %></span><span class="fs-sm text-end">(<%= result.type %>)</span></div>
+            </a>
+            <p class="fg-2">
+                <%= result.excerpt %>
+            </p>
+            <% }) %>
+            
+            <% } else if(query){ %>
+            <p>
+                No results found for "<%= query %>"
+            </p>
+        <% } %>
+
+</main>
+
+
+<%#Import the footer%>
+<%- include('../templates/footer'); -%>
+<%#/Import the footer%>

@@ -53,7 +53,6 @@ html {
 }
 
 body {
-  padding-bottom: 6rem;
   min-height: 100%;
   box-sizing: border-box;
   animation: fadein 2s;
@@ -63,7 +62,6 @@ body {
 
 h1  {
   font-weight: bold;
-  text-align: center; 
   }
 
  h2, h3, h4, h5, h6 {
@@ -108,11 +106,7 @@ small {font-size: .5em; padding-top: 0;}
 .dropdown-menu {background-color: #343a40;}
 
 
-/* ABOUT SECTION */
-.about {  
-  line-height: 160%;
-  min-height: 100vh;
-}
+
 
 /* SIDEBAR  */
 .sidebar {
@@ -332,3 +326,4 @@ small {font-size: .5em; padding-top: 0;}
 table {
   font-size: 0.8rem;
 }
+

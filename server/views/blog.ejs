@@ -1,0 +1,105 @@
+<%#Import the header%>
+<%- include('templates/header'); -%>
+<%#/Import the header%>
+
+
+<div class="sub-head">
+  <div class="container">
+    <nav aria-label="Breadcrumb" class="mb-4">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a class="breadcrumb-link" href="/">Harry &amp; Hermione</a></li>
+        &middot;
+        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/blog">Blog</a></li>
+      </ol>
+    </nav>
+    <p class="eyebrow-rule mb-4">Blog Posts</p>
+    <h1 class="display-serif fs-5xl mb-4">Blog Posts</h1>
+    <p class="fs-lg fg-2 mb-0" style="max-width:38rem">
+      A comprehensive list of mindless ramblings about Harry and Hermione that don't always make sense but in the greater scheme of things, always do.
+    </p>
+  </div>
+</div>
+
+
+<section class="featured-goty" id="featured">
+  <div class="row">
+    <div class="col-lg-6">
+<img src="../images/misc/bg-featured-goty.jpg" class="w-100 h-100" />
+    </div>
+
+    <div class="col-lg-6 px-5">
+      <h1>Featured Game of the Year</h1><hr />
+      <%# Blog List Loop %>
+      <% bloglist.slice(-1).forEach(function(blog) { %>
+    <div class="row">
+
+      <div class="col-sm-4 my-3">
+        <a href="/blog/<%= blog.shortname %>">
+          <img class="w-100" src="<%= blog.image %>" alt="Photo of <%= blog.shortname %>">
+        </a>
+      </div>
+      <div class="col-sm-8 my-3">
+        <h2><%= blog.title %></h2>
+        <div class="meta-data mb-3">
+          <a class="btn btn-light btn-sm text-uppercase text-dark" href="/writers/<%= blog.name %>"><%= blog.shortname %></a>
+          <a class="btn btn-light btn-sm text-uppercase text-dark">blogs</a>
+          <a class="btn btn-light btn-sm text-uppercase text-dark"><%= blog.releasedate %></a>
+        </div>
+
+        <p><%- blog.summary %></p>
+
+          <a href="/blog/<%= blog.shortname %>"><button class="btn btn-light btn-lg">Read More</button></a>
+        
+      </div>
+
+    </div><hr />
+      <%  }); %>
+      <%# / Blog List Loop %>
+      </div>
+
+    </div>
+  </div>
+</section>
+<div class="clearfix"></div>
+
+
+<section class="blog" id="blog">
+  <div class="container">
+    <h1>Previous Game of the Year Winners</h1><hr />
+
+              <%# Gamers List Loop %>
+              <% bloglist.reverse().splice(1).forEach(function(blog) { %>
+            <div class="row">
+
+              <div class="col-sm-3 my-3">
+                <a href="/blog/<%= blog.shortname %>">
+                  <img class="w-100" src="<%= blog.image %>" alt="Photo of <%= blog.shortname %>">
+                </a>
+              </div>
+              <div class="col-sm-9 my-3">
+                <h3><a href="/blog/<%= blog.shortname %>"></a><%= blog.shortname %> - <%= blog.title %></a></h3>
+                <div class="meta-data mb-3">
+                  <a class="btn btn-light btn-sm text-lowercase" href="/gamers/<%= blog.shortname %>"><%= blog.title %></a>
+                  <a class="btn btn-light btn-sm text-lowercase">Blog</a>
+                  <a class="btn btn-light btn-sm text-lowercase"><strong><%= blog.shortname %></strong></a>
+                </div>
+
+                <p><%- blog.summary %></p>
+
+                  <a href="/blog/<%= blog.shortname %>"><button class="btn btn-light btn-lg">Read More</button></a>
+                
+              </div>
+
+            </div><hr />
+
+              <%  }); %>
+              <%# / Gamers List Loop %>
+
+  </div>
+</section>
+
+
+
+<%#Import the footer%>
+<%- include('templates/footer'); -%>
+<%#/Import the footer%>

@@ -1,0 +1,132 @@
+<%# Import the header%>
+<%- include('../../templates/header'); -%>
+<%# /Import the header%>
+
+<%# Writers Details %>
+
+<div class="sub-head">
+  <div class="container">
+    <nav aria-label="Breadcrumb" class="mb-4">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a class="breadcrumb-link" href="/">Harry &amp; Hermione</a></li>
+        &middot;
+        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/fanfiction">Fanfiction</a></li>
+        &middot;
+        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/writers">Writers</a></li>
+        &middot;
+        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="<%= writers.path %>"><%= writers.title %></a></li>
+      </ol>
+    </nav>
+    <p class="eyebrow-rule mb-4">Writer Page</p>
+    <h1 class="display-serif fs-5xl mb-4"><%= writers.title %></h1>
+    <p class="fs-lg fg-2 mb-0" style="max-width:38rem">
+      <%= writers.summary %>
+    </p>
+  </div>
+</div>
+
+<main id="main">
+  <section class="section" id="story">
+    <div class="container">
+      <div class="row g-7 align-items-center">
+        <div class="lg:col-6">
+          <div class="ph ph-3x4"><img src="/images/writerspage/<%= writers.shortname %>.jpg" alt="Avatar of <%= writers.title %>" width="700" height="933" loading="lazy"></div>
+        </div>
+        <div class="lg:col-6">
+          <p class="eyebrow-rule mb-4">Writer</p>
+          <h2 class="display-serif section-title fs-4xl mb-5"><%= writers.title %></h2>
+          <p class="fg-2 mb-5">
+            <%= writers.description %>
+          </p>
+          <p class="fg-2 mb-5">
+
+          </p>
+          <p class="fg-2 mb-0">
+
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+    <section class="section bg-2" id="gifts">
+    <div class="container">
+      <div class="row g-7">
+        <div class="lg:col-4">
+          <p class="eyebrow-rule mb-4">Profiles</p>
+          <h2 class="display-serif section-title fs-4xl mb-0">Places,<br>to find them</h2>
+        </div>
+        <div class="lg:col-8">
+          <p class="fg-2 mb-6">
+            We have lived together for nine years and own two of most things. If
+            you would like to mark the day somehow, here are three ideas we would
+            actually be pleased about.
+          </p>
+          <div class="row g-5">
+            <div class="md:col-4">
+              <div class="gift-cell">
+                <p class="fw-semibold mb-3">Come to the wedding</p>
+                <p class="fg-2 fs-sm mb-0">Several of you are travelling a long way and staying over. That is the gift.</p>
+              </div>
+            </div>
+            <div class="md:col-4">
+              <div class="gift-cell">
+                <p class="fw-semibold mb-3">The honeymoon fund</p>
+                <p class="fg-2 fs-sm mb-0">We are going to Portugal in September. Contributions go towards that, not towards a toaster.</p>
+              </div>
+            </div>
+            <div class="md:col-4">
+              <div class="gift-cell">
+                <p class="fw-semibold mb-3">Openhands, Leeds</p>
+                <p class="fg-2 fs-sm mb-0">Jae has volunteered there for six years. A donation there means more to us than anything wrapped.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section">
+    <div class="container mb-6">
+      <p class="eyebrow-rule mb-4">Stories</p>
+      <h2 class="display-serif section-title fs-4xl mb-0">Notable Works of Fiction</h2>
+    </div>
+    <div class="container px-5 lg:px-6">
+                <div class="row mosaic  ">
+                <%# Boxart %>
+                <% if (boxart.reverse().length > 0) { %>
+                  <%for (i=0; i < boxart.length; i ++){ %>
+                      <div class="col">
+                        <div class="pixgrid clearfix zoom">
+                          <a href="/review/<%= boxart[i] %>"><img class="w-100" src="/images/boxart/<%= boxart[i] %>_tn.jpg"></a>
+                          </div>
+                      </div>
+  
+                  <%}%>
+                <% }  %>
+              <%# /Boxart %>
+            </div>
+              </div>
+    </div>
+  </section>
+
+
+
+
+          
+
+        
+        </div>
+          </section>
+
+
+      <%# /Writers Details %>
+
+
+        
+<%# Import the footer %>
+<%- include('../../templates/footer'); -%>
+<%# /Import the footer %>

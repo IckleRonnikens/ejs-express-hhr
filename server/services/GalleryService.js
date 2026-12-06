@@ -15,7 +15,7 @@ class GalleryService {
         if(!data) {
             return [];
         }
-        return JSON.parse(data).gallerys;
+        return JSON.parse(data).gallery;
     }
 
     async getNames(){

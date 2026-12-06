@@ -1,0 +1,42 @@
+<%#Import the header%>
+<%- include('../templates/header'); -%>
+<%#/Import the header%>
+
+<div class="sub-head">
+  <div class="container">
+    <nav aria-label="Breadcrumb" class="mb-4">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a class="breadcrumb-link" href="/">Harry &amp; Hermione</a></li>
+        &middot;
+        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/quotes">Quotes</a></li>
+      </ol>
+    </nav>
+    <p class="eyebrow-rule mb-4">Quotes</p>
+    <h1 class="display-serif fs-5xl mb-4">Quotes Page</h1>
+    <p class="fs-lg fg-2 mb-0" style="max-width:38rem">
+      A comprehensive list of mindless ramblings about Harry and Hermione that don't always make sense but in the greater scheme of things, always do.
+    </p>
+  </div>
+</div>
+
+<main id="main">
+  <section class="section">
+    <div class="container mb-6">
+      <p class="eyebrow-rule mb-4">Us, mostly outdoors</p>
+      <h2 class="display-serif section-title fs-4xl mb-0">A few photographs</h2>
+    </div>
+    <div class="container px-5 lg:px-6">
+      <div class="mosaic">
+        <div class="ph"><img src="img/gal-1.jpg" alt="Rowan and Jae on a hillside" width="900" height="900" loading="lazy"></div>
+        <div class="ph"><img src="img/gal-2.jpg" alt="The barn" width="600" height="600" loading="lazy"></div>
+        <div class="ph"><img src="img/gal-3.jpg" alt="Biscuit the dog" width="600" height="600" loading="lazy"></div>
+        <div class="ph"><img src="img/gal-4.jpg" alt="Wild flowers" width="600" height="600" loading="lazy"></div>
+        <div class="ph"><img src="img/gal-5.jpg" alt="The valley" width="600" height="600" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<%#Import the footer%>
+<%- include('../templates/footer'); -%>
+<%#/Import the footer%>

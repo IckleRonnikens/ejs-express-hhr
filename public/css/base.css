@@ -1,42 +1,6 @@
-/*!
- * Bootstrap 6 template kit — shared base
- * For Bootstrap 6.0.0-alpha1 (pinned 59cee6c)
- *
- * IMPORTANT: this file is deliberately NOT inside @layer. Bootstrap 6 wraps all
- * of its own CSS in cascade layers, so unlayered author CSS wins regardless of
- * source order. Consequence: avoid shorthand `margin` / `padding` / `background`
- * on elements that also carry Bootstrap utilities — the shorthand silently beats
- * `.mb-6` and friends. Use longhands.
- */
-
-/* ---------------------------------------------------------------
-   Closed <dialog> fix — REQUIRED
-
-   alpha1 ships `.dialog { display: flex }` with no `:not([open])` guard, so a
-   closed dialog beats the UA's `dialog:not([open]) { display: none }` and keeps
-   ~500px of layout space at the bottom of the page. Scope to `.dialog` only:
-   `.drawer` must stay in flow so navbar-expand can inline it on desktop.
-   --------------------------------------------------------------- */
-
 dialog.dialog:not([open]) {
   display: none;
 }
-
-/* ---------------------------------------------------------------
-   Brand retheming
-
-   `.theme-primary` maps --bs-theme-* from the WHOLE --bs-primary-* family, so
-   setting --bs-primary-base alone retints your own CSS and leaves every
-   Bootstrap button, badge and pill stock blue. Stock values derive from a
-   --bs-blue-* scale with the hue inlined at every step, so there is no single
-   upstream variable to swap either.
-
-   This block rebuilds the family from one --brand token. A template only needs:
-
-       :root { --brand: oklch(50% 0.14 32); }
-
-   in its own stylesheet — everything below follows.
-   --------------------------------------------------------------- */
 
 :root {
   --brand: var(--bs-blue-500);
@@ -643,3 +607,9 @@ dialog.dialog:not([open]) {
 }
 
 .spec-row:last-child { border-bottom: 0; }
+
+
+.img-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.6rem; }
+@media (width >= 768px) { .img-grid { grid-template-columns: repeat(4, 1fr); } }
+.img-grid .ph { aspect-ratio: 1; }
+.img-grid > *:first-child { grid-column: span 2; grid-row: span 2; }

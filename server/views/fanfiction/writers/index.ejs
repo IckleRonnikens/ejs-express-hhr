@@ -1,0 +1,51 @@
+<%#Import the header%>
+<%- include('../../templates/header'); -%>
+<%#/Import the header%>
+
+<div class="sub-head">
+  <div class="container">
+    <nav aria-label="Breadcrumb" class="mb-4">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a class="breadcrumb-link" href="/">Harry &amp; Hermione</a></li>
+        &middot;
+        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/fanfiction">Fanfiction</a></li>
+        &middot;
+        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/writers">Writers</a></li>
+      </ol>
+    </nav>
+    <p class="eyebrow-rule mb-4">Writers Page</p>
+    <h1 class="display-serif fs-5xl mb-4">Our Writers</h1>
+    <p class="fs-lg fg-2 mb-0" style="max-width:38rem">
+      The barn is up a single-track road with no pavement, so please do not plan
+      to walk from town in the dark.
+    </p>
+  </div>
+</div>
+
+<main id="main">
+<div class="container">
+<div class="content-wrapper">
+<%# Writers List Loop %>
+<% writerslist.forEach(function(writers) { %>
+  <div class="news-card">
+    <a href="/fanfiction/writers/<%= writers.shortname %>" class="news-card__card-link"></a>
+    <img src="/images/writerspage/<%= writers.shortname %>.jpg" alt="" class="news-card__image">
+    <div class="news-card__text-wrapper">
+      <h2 class="news-card__title"><%= writers.title %></h2>
+      <div class="news-card__post-date">Jan 29, 2018</div>
+      <div class="news-card__details-wrapper">
+        <p class="news-card__excerpt"><%= writers.summary %></p>
+        <a href="/fanfiction/writers/<%= writers.shortname %>" class="news-card__read-more">Read more <i class="fas fa-long-arrow-alt-right"></i></a>
+      </div>
+    </div>
+  </div>
+<%  }); %>
+<%# / Writers List Loop %>
+</div>
+</div>
+</main>
+
+
+<%#Import the footer%>
+<%- include('../../templates/footer'); -%>
+<%#/Import the footer%>

@@ -1,0 +1,68 @@
+<%# Import the header%>
+<%- include('templates/header'); -%>
+<%# /Import the header%>
+
+<section class="blog-details" id="blogdetails">
+  <div class="container">
+      <%# Blog Details %>
+
+      <h1><%- blogPost.shortname %> Winner: <%= blogPost.title %></h1><hr />
+            <div class="row">
+              <div class="col-sm-3">
+                <a href="./<%= blogPost.shortname %>">
+                  <img class="w-100" src="<%= blogPost.image %>" alt="Photo of <%= blogPost.title %>" />
+                  </a>
+                  <table class="table table-striped w-100">
+
+                    <tbody>
+                      <tr>
+                        <th scope="row">Developer:</th>
+                        <td><strong><%= blogPost.developer %></strong></td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Publisher:</th>
+                        <td><strong><%- blogPost.publisher %></strong></td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Genre:</th>
+                        <td><strong><%- blogPost.genre %></strong></td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Date:</th>
+                        <td><strong><%- blogPost.releasedate %></strong></td>
+                      </tr>
+                      </tbody>
+                  </table>
+
+              </div>
+
+              <div class="col-sm-6 ">
+                <p class="text-justify"><%- blogPost.description %></p>
+              </div>
+
+              <div class="col-sm-3 text-center">
+                <p>Honourable Mentions</p><hr />
+                <div class="row">
+                  <div class="col-sm-6">
+                    <img class="w-100 zoom" src="/images/boxart/<%- blogPost.second %>.jpg" alt="Photo of <%= blogPost.second %>"/>
+                  </div>
+                  <div class="col-sm-6">
+                    <img class="w-100 zoom" src="/images/boxart/<%- blogPost.third %>.jpg" alt="Photo of <%= blogPost.third %>"/>
+
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+            
+          </section>
+
+
+
+<%# /Blog Detail %>
+
+
+<%# Import the footer %>
+<%- include('templates/footer'); -%>
+<%# /Import the footer %>

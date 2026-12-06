@@ -3,25 +3,39 @@ module.exports = {
     development: {
         sitename: 'Harry and Hermione [Development]',
         data: {
-            gamers: path.join(__dirname, 'data/gamers.json'),
+            about: path.join(__dirname, 'data/about.json'),
+            blog: path.join(__dirname, 'data/blog.json'),
+
+            fanart: path.join(__dirname, 'data/fanart.json'),
+            artists: path.join(__dirname, 'data/artists.json'),
+            gallery: path.join(__dirname, 'data/gallery.json'),
+
+            fanfiction: path.join(__dirname, 'data/fanfiction.json'),
+            writers: path.join(__dirname, 'data/writers.json'),
+            archives: path.join(__dirname, 'data/archives.json'),
+
             feedback: path.join(__dirname, 'data/feedback.json'),
-            review: path.join(__dirname, 'data/review.json'),
-            goty: path.join(__dirname, 'data/goty.json'),
-            users: path.join(__dirname, 'data/users.json'),
-            gallery: path.join(__dirname, 'data/gallery.json')
+            quotes: path.join(__dirname, 'data/quotes.json')
         }
 
     },
     production: {
         sitename: 'Harry and Hermione',
         data: {
-            gamers: path.join(__dirname, 'data/gamers.json'),
-            feedback: path.join(__dirname, 'data/feedback.json'),
-            review: path.join(__dirname, 'data/review.json'),
-            goty: path.join(__dirname, 'data/goty.json'),
-            users: path.join(__dirname, 'data/users.json'),
-            gallery: path.join(__dirname, 'data/gallery.json')
+            about: path.join(__dirname, 'data/about.json'),
+            blog: path.join(__dirname, 'data/blog.json'),
+            
+            fanart: path.join(__dirname, 'data/fanart.json'),
+            artists: path.join(__dirname, 'data/artists.json'),
+            gallery: path.join(__dirname, 'data/gallery.json'),
 
+
+            fanfiction: path.join(__dirname, 'data/fanfiction.json'),
+            writers: path.join(__dirname, 'data/writers.json'),
+            archives: path.join(__dirname, 'data/archives.json'),
+
+            feedback: path.join(__dirname, 'data/feedback.json'),
+            quotes: path.join(__dirname, 'data/quotes.json')
         }
     }
 }
