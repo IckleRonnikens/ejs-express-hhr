@@ -1,7 +1,7 @@
 {
   "blog": [
   {
-    "title" : "The Troll In The Dungeons",
+    "title" : "The Troll In The Dungeon",
     "second": "",
     "third": "",
     "image": "",
@@ -10,8 +10,8 @@
     "publisher": "",
     "releasedate": "",
     "rating": "",
-    "shortname" : "",
-    "summary": "",
+    "shortname" : "the-troll-in-the-dungeon",
+    "summary": "A",
     "description": ""
   }
  ]

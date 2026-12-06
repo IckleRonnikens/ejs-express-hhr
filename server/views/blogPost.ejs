@@ -2,61 +2,61 @@
 <%- include('templates/header'); -%>
 <%# /Import the header%>
 
-<section class="blog-details" id="blogdetails">
+
+<%# Blog Details %>
+
+<div class="sub-head">
   <div class="container">
-      <%# Blog Details %>
+    <nav aria-label="Breadcrumb" class="mb-4">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a class="breadcrumb-link" href="/">Harry &amp; Hermione</a></li>
+        &middot;
+        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/blog">Blog</a></li>
+        &middot;
+        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/blog/<%= blogPost.shortname %>"><%= blogPost.title %></a></li>
+      </ol>
+    </nav>
+    <p class="eyebrow-rule mb-4">Blog Post</p>
+    <h1 class="display-serif fs-5xl mb-4"><%= blogPost.title %></h1>
+    <p class="fs-lg fg-2 mb-0" style="max-width:38rem">
+      <%= blogPost.summary %>
+    </p>
+  </div>
+</div>
 
-      <h1><%- blogPost.shortname %> Winner: <%= blogPost.title %></h1><hr />
-            <div class="row">
-              <div class="col-sm-3">
-                <a href="./<%= blogPost.shortname %>">
-                  <img class="w-100" src="<%= blogPost.image %>" alt="Photo of <%= blogPost.title %>" />
-                  </a>
-                  <table class="table table-striped w-100">
+<main id="main">
 
-                    <tbody>
-                      <tr>
-                        <th scope="row">Developer:</th>
-                        <td><strong><%= blogPost.developer %></strong></td>
-                      </tr>
-                      <tr>
-                        <th scope="row">Publisher:</th>
-                        <td><strong><%- blogPost.publisher %></strong></td>
-                      </tr>
-                      <tr>
-                        <th scope="row">Genre:</th>
-                        <td><strong><%- blogPost.genre %></strong></td>
-                      </tr>
-                      <tr>
-                        <th scope="row">Date:</th>
-                        <td><strong><%- blogPost.releasedate %></strong></td>
-                      </tr>
-                      </tbody>
-                  </table>
+  <section class="section" >
+    <div class="container">
+      <div class="row g-7 align-items-center">
+        <div class="lg:col-6">
+          <p class="eyebrow-rule mb-4">How we got here</p>
+          <h2 class="display-serif section-title fs-4xl mb-5">Eleven years, one very slow decision</h2>
+          <p class="fg-2 mb-5">
+            We met in 2016 queuing for a fire door at a gig neither of us
+            especially wanted to be at. Jae was holding two coats. Rowan was
+            holding a pint of something that had gone warm.
+          </p>
+          <p class="fg-2 mb-5">
+            There was a flat in Sheffield, then a dog called Biscuit, then a
+            slightly bigger flat because of the dog. Jae proposed on a walk above
+            Hardcastle Crags in the rain, which is why we are getting married
+            about a mile from that spot.
+          </p>
+          <p class="fg-2 mb-0">
+            We would love you to be there. There is a barn, there is a long
+            table, and there is more food than is strictly sensible.
+          </p>
+        </div>
+        <div class="lg:col-6">
+          <div class="ph ph-3x4"><img src="<%= blogPost.image %>" alt="Rowan and Jae" width="700" height="933" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-              </div>
 
-              <div class="col-sm-6 ">
-                <p class="text-justify"><%- blogPost.description %></p>
-              </div>
 
-              <div class="col-sm-3 text-center">
-                <p>Honourable Mentions</p><hr />
-                <div class="row">
-                  <div class="col-sm-6">
-                    <img class="w-100 zoom" src="/images/boxart/<%- blogPost.second %>.jpg" alt="Photo of <%= blogPost.second %>"/>
-                  </div>
-                  <div class="col-sm-6">
-                    <img class="w-100 zoom" src="/images/boxart/<%- blogPost.third %>.jpg" alt="Photo of <%= blogPost.third %>"/>
-
-                  </div>
-                </div>
-
-              </div>
-
-            </div>
-            
-          </section>
 
 
 
