@@ -19,7 +19,7 @@ module.exports = (param) => {
         try {
             const promises = []; 
             promises.push(artistsService.getArtists(req.params.name)); 
-            promises.push(artistsService.getBoxartForArtists(req.params.name)); 
+            promises.push(artistsService.getArtworksForArtists(req.params.name)); 
             const result = await Promise.all(promises) 
 
             if(!result[0]){
@@ -29,7 +29,7 @@ module.exports = (param) => {
             return res.render('fanart/artists/artistsDetails', {
                 page: req.params.name, 
                 artists: result[0],
-                boxart: result[1],
+                artworks: result[1],
             });
         }catch (err){
             return next(err);

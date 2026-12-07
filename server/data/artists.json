@@ -6,7 +6,7 @@
     "number" : 34,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": ["01", "02", "03", "04", "05"]
   },{
     "title" : "Adalovelaced",
     "name": "adalovelaced",
@@ -14,7 +14,7 @@
     "number" : 3,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Amandioka",
     "name": "amandioka",
@@ -22,7 +22,7 @@
     "number" : 17,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Angie",
     "name": "angie",
@@ -30,7 +30,7 @@
     "number" : 20,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Annephobic",
     "name": "annephobic",
@@ -38,7 +38,7 @@
     "number" : 8,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Arishatistic",
     "name": "arishatistic",
@@ -46,7 +46,7 @@
     "number" : 111,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Arwaisherenow",
     "name": "arwaisherenow",
@@ -54,7 +54,7 @@
     "number" : 2,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Asha",
     "name": "asha",
@@ -62,7 +62,7 @@
     "number" : 26,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Cele",
     "name": "cele",
@@ -70,7 +70,7 @@
     "number" : 21,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Christyyeee",
     "name": "christyyeee",
@@ -78,7 +78,7 @@
     "number" : 39,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Clog",
     "name": "clog",
@@ -86,7 +86,7 @@
     "number" : 3,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Cyy",
     "name": "cyy",
@@ -94,7 +94,7 @@
     "number" : 68,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "DemaParbat",
     "name": "demaparbat",
@@ -102,7 +102,7 @@
     "number" : 52,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Disgruntledwing",
     "name": "disgruntledwing",
@@ -110,7 +110,7 @@
     "number" : 67,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Elena Tesnickaya",
     "name": "elena-tesnickaya",
@@ -118,7 +118,7 @@
     "number" : 13,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Fi Masak",
     "name": "fi-masak",
@@ -126,7 +126,7 @@
     "number" : 90,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Gelanxiaer",
     "name": "gelanxiaer",
@@ -134,7 +134,7 @@
     "number" : 2,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Gwendy",
     "name": "gwendy",
@@ -142,7 +142,7 @@
     "number" : 49,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "HastyHand",
     "name": "hastyhand",
@@ -150,7 +150,7 @@
     "number" : 56,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Kiwi",
     "name": "kiwi",
@@ -158,7 +158,7 @@
     "number" : 18,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "LovelyRugbee",
     "name": "lovelyrugbee",
@@ -166,7 +166,7 @@
     "number" : 19,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Luchaun",
     "name": "luchaun",
@@ -174,7 +174,7 @@
     "number" : 21,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Lynne",
     "name": "lynne",
@@ -182,7 +182,7 @@
     "number" : 2,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Nili",
     "name": "nili",
@@ -190,7 +190,7 @@
     "number" : 14,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Patronustrip",
     "name": "patronustrip",
@@ -198,7 +198,7 @@
     "number" : 21,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Prophecy Marauder 45",
     "name": "prophecy-marauder-45",
@@ -206,7 +206,7 @@
     "number" : 58,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Ratio",
     "name": "ratio",
@@ -214,7 +214,7 @@
     "number" : 2,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "RayDarkWolf",
     "name": "raydarkwolf",
@@ -222,7 +222,7 @@
     "number" : 50,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Rubus",
     "name": "rubus",
@@ -230,7 +230,7 @@
     "number" : 2,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Sakura",
     "name": "sakura",
@@ -238,7 +238,7 @@
     "number" : 2,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Shirara",
     "name": "shirara",
@@ -246,7 +246,7 @@
     "number" : 71,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Shusha",
     "name": "shusha",
@@ -254,7 +254,7 @@
     "number" : 2,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Sspill",
     "name": "sspill",
@@ -262,7 +262,7 @@
     "number" : 30,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Stiles by Miles",
     "name": "stilesbymiles",
@@ -270,7 +270,7 @@
     "number" : 7,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Ted the Ted",
     "name": "tedtheted",
@@ -278,7 +278,7 @@
     "number" : 7,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Tsu",
     "name": "tsu",
@@ -286,7 +286,7 @@
     "number" : 1,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Unbadger",
     "name": "unbadger",
@@ -294,7 +294,7 @@
     "number" : 12,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Up the Hill",
     "name": "upthehill",
@@ -302,7 +302,7 @@
     "number" : 8,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Valkxxs",
     "name": "valkxxs",
@@ -310,7 +310,7 @@
     "number" : 29,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   },{
     "title" : "Yanka",
     "name": "yanka",
@@ -318,6 +318,6 @@
     "number" : 55,
     "summary" : "",
     "description": "",
-    "boxart": []
+    "artworks": []
   }]
 }

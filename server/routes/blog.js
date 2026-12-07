@@ -25,7 +25,7 @@ module.exports = (param) => {
             return res.render('blogPost', {
                 page: req.params.name, 
                 blogPost: result[0],
-                boxart: result[1],
+                artworks: result[1],
             });
         }catch (err){
             return next(err);

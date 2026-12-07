@@ -55,29 +55,29 @@ class ArtistsService {
         }
     }
 
-    async getBoxartForArtists(shortname){
+    async getArtworksForArtists(shortname){
         const data = await this.getData();
         const artists = data.find((artists) => {
             return artists.shortname === shortname;
         });
 
-        if(!artists || !artists.boxart) return null; 
-        return artists.boxart; 
+        if(!artists || !artists.artworks) return null; 
+        return artists.artworks; 
     }
 
-    async getAllBoxart(){
+    async getAllArtworks(){
 
         const data = await this.getData();
-        const boxarts = data.map((artists) => {
-            return artists.boxart;
+        const artworks = data.map((artists) => {
+            return artists.artworks;
         });
 
-        var allBoxart = [];
+        var allArtworks = [];
 
-        boxarts.forEach(function(element) {
-            allBoxart.push(...element);
+        artworks.forEach(function(element) {
+            allArtworks.push(...element);
         });
-        return allBoxart;
+        return allArtworks;
     }
 }
 module.exports = ArtistsService;
