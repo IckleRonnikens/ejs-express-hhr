@@ -22,8 +22,6 @@
 
 <main id="main">
 
-
-  <!-- RSVP -->
   <section class="section bg-1" id="rsvp">
     <div class="container">
       <div class="row g-7">
@@ -75,72 +73,65 @@
     </div>
   </section>
 
-<section class="feedback" id="feedback">
-  <div class="container" >
-    <div class="row">
-      <div class="col-sm-12">
-        <h1 >Send us feedback</h1><hr />
-        <%# Feedback Form %>
-          <form class="feedback-form" action="/feedback" method="POST">
-            <div class="form-group">
-              <label for="feedback-form-name">Name</label>
-              <input class="form-control" id="feedback-form-name" type="text" placeholder="Enter your name" name="fbName">
-            </div>
-            <div class="form-group">
-              <label for="feedback-form-title">Title</label>
-              <input class="form-control" id="feedback-form-title" type="text" placeholder="Title of your feedback" name="fbTitle">
-            </div>
-            <div class="form-group">
-              <label for="feedback-form-message">Message</label>
-              <textarea class="form-control" id="feedback-form-message" type="text" placeholder="Enter your message, then hit the submit" rows="6" name="fbMessage"></textarea>
-            </div>
-            <button class="btn btn-dark" type="submit">Submit</button>
-            <button class="btn btn-danger" type="submit">Clear</button>
-            <button class="btn btn-light"><a href="/feedback#subfeedback">Read Feedback</a></button>
 
-          </form>
-        <%# /Feedback Form %>
-      </div>
-      <%# primary %>
-    </div>
-  </div>
-</section>
+  <section class="section bg-2" id="subfeedback">
+    <div class="container">
+      <div class="row g-7">
+        <div class="lg:col-4">
+          <p class="eyebrow-rule mb-4">Feedback</p>
+          <h2 class="display-serif section-title fs-4xl mb-5">Please give<br>your Feedback</h2>
+          <p class="fg-2 mb-5">
+            We'd love to know what you think of the site, what feature you think is missing from the site, and what you think still needs working on.<br><br>
+            Whilst we appreciate constructive feedback, please remember this website was developed by just one person, and negativity isn't going to help improve.<br><br>
+            Unwanted comments will be deleted.
+          </p>
 
-<section class="feedback" id="subfeedback">
+        </div>
+
+        <div class="lg:col-8">
+          <div class="rsvp">
   <div class="container">
 
     <div class="row">
       <div class="col-sm-12">
 
-        <h1 class="article-title">Recent Feedback</h1><hr />
 
-        <%# Feedback List Loop %>
-        <% feedbacklist.forEach(function(item) { %> 
+
 
           <table class="table table-striped w-100 text-center">
             <thead>
-              <tr>
-                <th scope="col"></th>
-                <th scope="col"></th>
-                <th scope="col"></th>
-              </tr>
+            <tr>
+              <th scope="col">Name</th>
+              <th scope="col">Title</th>
+              <th scope="col">Message</th>
+            </tr>
             </thead>
+        <%# Feedback List Loop %>
+        <% feedbacklist.forEach(function(item) { %> 
             <tbody>
               <tr>
-                <th scope="row"><%= item.name %></th>
+                <td><%= item.name %></td>
                 <td><%= item.title %></td>
                 <td><%= item.message %></td>
               </tr>
             </tbody>
-          </table>
             <%  }); %>
           <%# Feedback List Loop %>
+          </table>
+
           </div>
         </div>
       <%# secondary %>
     </div>
   <%# container %>
-</section>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
 
 </main>
 

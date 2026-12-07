@@ -31,7 +31,7 @@
         </div>
         <div class="lg:col-6">
           <p class="eyebrow-rule mb-4">Freatured, Latest Post</p>
-          <h2 class="display-serif section-title fs-4xl mb-5"><%= blog.title %></h2>
+          <h2 class="display-serif section-title fs-4xl mb-5"><a href="/blog/<%= blog.shortname %>"><%= blog.title %></a></h2>
           <p class="fg-2 mb-5">
             <%= blog.description %>
           </p>
@@ -45,6 +45,7 @@
             We would love you to be there. There is a barn, there is a long
             table, and there is more food than is strictly sensible.
           </p>
+          <a class="btn btn-solid theme-primary btn-lg mt-6" href="/blog/<%= blog.shortname %>">Read Blog</a>
         </div>
       </div>
     </div>
