@@ -2,35 +2,50 @@
 <%- include('../../templates/header'); -%>
 <%#/Import the header%>
 
-<section class="gamers" id="allgamers">
+<div class="sub-head">
   <div class="container">
-    <h1>All Artists</h1><hr />
-
-              <%# Artists List Loop %>
-              <% artistslist.forEach(function(artists) { %>
-            <div class="row">
-
-              <div class="col-sm-3">
-                <a href="/fanart/artists/<%= artists.shortname %>">
-                  <img class="w-100 " src="/images/artists/<%= artists.shortname %>.jpg" alt="Photo of <%= artists.shortname %>">
-                </a>
-              </div>
-              <div class="col-sm-9 ">
-                <h3><a href="/fanart/artists/<%= artists.shortname %>"><%= artists.title %></a></h3>
-                <h5> AKA
-                  <a href="/fanart/artists/<%= artists.shortname %>"><%= artists.name %></a>
-                </h5>
-                <p><%- artists.summary %></p><br />
-                <a href="/fanart/artists/<%= artists.shortname %>"><button class="btn btn-light">View Profile</button></a>
-              </div>
-
-            </div><hr />
-
-              <%  }); %>
-              <%# / Artists List Loop %>
-
+    <nav aria-label="Breadcrumb" class="mb-4">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a class="breadcrumb-link" href="/">Harry &amp; Hermione</a></li>
+        &middot;
+        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/fanart">Fanart</a></li>
+        &middot;
+        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/fanart/artists">artists</a></li>
+      </ol>
+    </nav>
+    <p class="eyebrow-rule mb-4">Artists Page</p>
+    <h1 class="display-serif fs-5xl mb-4">Our Artists</h1>
+    <p class="fs-lg fg-2 mb-0" style="max-width:38rem">
+      The barn is up a single-track road with no pavement, so please do not plan
+      to walk from town in the dark.
+    </p>
   </div>
-</section>
+</div>
+
+<main id="main">
+<div class="container">
+<div class="content-wrapper">
+<%# Artists List Loop %>
+<% artistslist.forEach(function(artists) { %>
+  <div class="news-card">
+    <a href="/fanart/artists/<%= artists.shortname %>" class="news-card__card-link"></a>
+    <img src="/images/artistspage/<%= artists.shortname %>.jpg" alt="" class="news-card__image">
+    <div class="news-card__text-wrapper">
+      <h2 class="news-card__title"><%= artists.title %></h2>
+      <div class="news-card__post-date"><%= artists.number %> Artworks</div>
+      <div class="news-card__details-wrapper">
+        <p class="news-card__excerpt"><%= artists.summary %></p>
+        <a href="/fanart/artists/<%= artists.shortname %>" class="news-card__read-more">View Art <i class="fas fa-long-arrow-alt-right"></i></a>
+      </div>
+    </div>
+  </div>
+<%  }); %>
+<%# / Artists List Loop %>
+</div>
+</div>
+</main>
+
+
 <%#Import the footer%>
 <%- include('../../templates/footer'); -%>
 <%#/Import the footer%>

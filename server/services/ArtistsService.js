@@ -27,14 +27,14 @@ class ArtistsService {
     async getList(){
         const data = await this.getData();
         return data.map((artists) => {
-            return {name:artists.name, shortname: artists.shortname, title: artists.title, summary: artists.summary};
+            return {name:artists.name, shortname: artists.shortname, number: artists.number, title: artists.title, summary: artists.summary};
         });
     }
 
     async getListShort(){
         const data = await this.getData();
         return data.map((artists) => {
-            return {name:artists.name, shortname: artists.shortname, title: artists.title, summary: artists.summary};
+            return {name:artists.name, shortname: artists.shortname, number: artists.number, title: artists.title, summary: artists.summary};
         });
     }
 
@@ -46,11 +46,12 @@ class ArtistsService {
         if(!artists) return null;
         
         return {
-            title: artists.title,
             name: artists.name,
             shortname: artists.shortname,
-            description: artists.description, 
-            summary: artists.summary
+            number: artists.number,
+            title: artists.title,
+            summary: artists.summary,
+            description: artists.description
         }
     }
 
