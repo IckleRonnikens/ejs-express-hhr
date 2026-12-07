@@ -12,6 +12,7 @@ const fanfictionRoutes = require('./fanfiction');
 const writersRoutes = require('./writers'); 
 const archivesRoutes = require('./archives'); 
 
+const faqRoutes = require('./faq');
 const feedbackRoutes = require('./feedback');
 
 const quotesRoutes = require('./quotes');
@@ -45,6 +46,7 @@ module.exports = (param) => {
     router.use('/writers', writersRoutes(param));
     router.use('/archives', archivesRoutes(param));
 
+    router.use('/faq', faqRoutes(param));
     router.use('/feedback', feedbackRoutes(param));
 
     router.use('/quotes', quotesRoutes(param));

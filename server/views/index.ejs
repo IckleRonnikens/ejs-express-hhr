@@ -61,9 +61,9 @@
       </p><br>
       <div class="row g-7 align-items-center">
       <%# Writers List Loop %>
-        <% writerslist.forEach(function(item) { %>
+        <% writerslist.slice(0, 4).forEach(function(item) { %>
         <div class="lg:col-3">
-          <div class="ph ph-3x4"><img src="./images/writers/<%= item.shortname %>.jpg" alt="Photo of <%= item.shortname %>" class="img-fluid" width="700" height="933" loading="lazy"></div>
+          <div class="ph ph-3x4"><img src="/images/writerspage/<%= item.shortname %>.jpg" alt="Photo of <%= item.shortname %>" class="img-fluid" width="700" height="933" loading="lazy"></div>
           <p class="eyebrow-rule mb-4">
             AKA
             <a href="/writers/<%= item.shortname %>"><%= item.name %></a>
@@ -128,9 +128,9 @@
       </p><br>
       <div class="row g-7 align-items-center">
       <%# Artists List Loop %>
-        <% artistslist.forEach(function(item) { %>
+        <% artistslist.slice(0, 4).forEach(function(item) { %>
         <div class="lg:col-3">
-          <div class="ph ph-3x4"><img src="./images/artists/<%= item.shortname %>.jpg" alt="Photo of <%= item.shortname %>" class="img-fluid" width="700" height="933" loading="lazy"></div>
+          <div class="ph ph-3x4"><img src="/images/artistspage/<%= item.shortname %>.jpg" alt="Photo of <%= item.shortname %>" class="img-fluid" width="700" height="933" loading="lazy"></div>
           <p class="eyebrow-rule mb-4">
             AKA
             <a href="/artists/<%= item.shortname %>"><%= item.name %></a>
@@ -144,12 +144,6 @@
     </div>
   </section>
   <%#/List of Artists%>
-
-
-
-
-
-
 
 </main>
 

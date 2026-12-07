@@ -1,0 +1,64 @@
+<%#Import the header%>
+<%- include('templates/header'); -%>
+<%#/Import the header%>
+
+
+<div class="sub-head">
+  <div class="container">
+    <nav aria-label="Breadcrumb" class="mb-4">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a class="breadcrumb-link" href="/">Harry &amp; Hermione</a></li>
+        &middot;
+        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/faq">FAQ</a></li>
+      </ol>
+    </nav>
+    <p class="eyebrow-rule mb-4">FAQ</p>
+    <h1 class="display-serif fs-5xl mb-4">Frequently Asked Questions</h1>
+    <p class="fs-lg fg-2 mb-0" style="max-width:38rem">
+      The barn is up a single-track road with no pavement, so please do not plan
+      to walk from town in the dark.
+    </p>
+  </div>
+</div>
+
+<main id="main">
+  <section class="section">
+    <div class="container">
+      <div class="row g-7">
+        <div class="lg:col-12">
+            <h2 class="display-serif section-title fs-2xl mb-4 mt-7">Questions</h2>
+            <div class="accordion">
+              <details class="accordion-item" name="wfaq" open>
+                <summary class="accordion-header">Can I bring my children?
+                  <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                </summary>
+                <div class="accordion-body fg-2">Yes, and please do. Add them to your party on the RSVP and choose the children's portion. There is a room off the barn with beanbags and a projector for when it all gets too much.</div>
+              </details>
+              <details class="accordion-item" name="wfaq">
+                <summary class="accordion-header">What should I wear?
+                  <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                </summary>
+                <div class="accordion-body fg-2">Whatever you like. The barn floor is stone and the field is a field, so heels are a decision rather than a rule. It will be colder than you expect after nine.</div>
+              </details>
+              <details class="accordion-item" name="wfaq">
+                <summary class="accordion-header">Is it accessible?
+                  <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                </summary>
+                <div class="accordion-body fg-2">The barn, the courtyard and the accessible WC are all step-free, and there is drop-off right at the door. The upper hay barn is up eight steps with a handrail and nothing essential happens there. Tell us on the RSVP and we will reserve a table near the front.</div>
+              </details>
+              <details class="accordion-item" name="wfaq">
+                <summary class="accordion-header">I have a dietary requirement not on the list
+                  <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                </summary>
+                <div class="accordion-body fg-2">Put it in the notes box on your RSVP. The kitchen would much rather know in March than be told on the day, and they are genuinely good about it.</div>
+              </details>
+            </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<%#Import the footer%>
+<%- include('templates/footer'); -%>
+<%#/Import the footer%>

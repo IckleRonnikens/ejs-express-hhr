@@ -18,6 +18,7 @@ const FanfictionService = require('./services/FanfictionService');
 const WritersService = require('./services/WritersService');  
 const ArchivesService = require('./services/ArchivesService');  
 
+const FaqService = require('./services/FaqService');  
 const FeedbackService = require('./services/FeedbackService');  
 
 const QuotesService = require('./services/QuotesService');  
@@ -40,6 +41,7 @@ const fanfictionService = new FanfictionService(config.data.fanfiction);
 const writersService = new WritersService(config.data.writers); 
 const archivesService = new ArchivesService(config.data.archives); 
 
+const faqService = new FaqService(config.data.faq); 
 const feedbackService = new FeedbackService(config.data.feedback); 
 
 const quotesService = new QuotesService(config.data.quotes); 
@@ -78,6 +80,7 @@ app.use('/', routes({
     fanfictionService: fanfictionService,
     writersService: writersService,
     archivesService: archivesService,
+    faqService: faqService,
     feedbackService: feedbackService,
     quotesService: quotesService
 }));

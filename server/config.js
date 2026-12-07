@@ -14,6 +14,7 @@ module.exports = {
             writers: path.join(__dirname, 'data/writers.json'),
             archives: path.join(__dirname, 'data/archives.json'),
 
+            faq: path.join(__dirname, 'data/faq.json'),
             feedback: path.join(__dirname, 'data/feedback.json'),
             quotes: path.join(__dirname, 'data/quotes.json')
         }
@@ -34,6 +35,7 @@ module.exports = {
             writers: path.join(__dirname, 'data/writers.json'),
             archives: path.join(__dirname, 'data/archives.json'),
 
+            faq: path.join(__dirname, 'data/faq.json'),
             feedback: path.join(__dirname, 'data/feedback.json'),
             quotes: path.join(__dirname, 'data/quotes.json')
         }
