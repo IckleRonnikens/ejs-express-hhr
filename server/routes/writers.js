@@ -19,7 +19,7 @@ module.exports = (param) => {
         try {
             const promises = []; 
             promises.push(writersService.getWriters(req.params.name)); 
-            promises.push(writersService.getBoxartForWriters(req.params.name)); 
+            promises.push(writersService.getStoriesForWriters(req.params.name)); 
             const result = await Promise.all(promises) 
 
             if(!result[0]){
@@ -29,7 +29,7 @@ module.exports = (param) => {
             return res.render('fanfiction/writers/writersDetails', {
                 page: req.params.name, 
                 writers: result[0],
-                boxart: result[1],
+                stories: result[1],
             });
         }catch (err){
             return next(err);

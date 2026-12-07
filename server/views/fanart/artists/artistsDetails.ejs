@@ -29,15 +29,15 @@
 <main id="main">
     <section class="section">
     <div class="container mb-6">
-      <p class="eyebrow-rule mb-4">Us, mostly outdoors</p>
-      <h2 class="display-serif section-title fs-4xl mb-0">A few photographs</h2>
+      <p class="eyebrow-rule mb-4"><%= artists.number %> artworks</p>
+      <h2 class="display-serif section-title fs-4xl mb-0"><%= artists.title %> Artworks</h2>
     </div>
     <div class="container px-5 lg:px-6">
       <div class="mosaic">
       <%# Artworks %>
-        <% if (artworks.reverse().length > 0) { %>
+        <% if (artworks.length > 0) { %>
           <%for (i=0; i < artworks.length; i ++){ %>
-        <a href="" data-lightbox="Gallery" data-caption="Artworks by <%= artists.name %>"><div class="ph"><img src="/../../../images/artworkspage/<%= artworks[i] %>.jpg" alt="Artworks of <%= artists.title %>" width="900" height="900" loading="lazy"></div></a>
+        <a href="" data-lightbox="Gallery" data-caption="Artworks by <%= artists.title %>"><div class="ph"><img src="../../images/artworks/<%= artists.shortname %>/<%= artworks[i] %>.jpg"" alt="Artworks of <%= artists.title %>" width="900" height="900" loading="lazy"></div></a>
           <%}%>
         <% }  %>
       <%# /Artworks %>

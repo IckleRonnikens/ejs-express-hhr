@@ -54,29 +54,29 @@ class WritersService {
         }
     }
 
-    async getBoxartForWriters(shortname){
+    async getStoriesForWriters(shortname){
         const data = await this.getData();
         const writers = data.find((writers) => {
             return writers.shortname === shortname;
         });
 
-        if(!writers || !writers.boxart) return null; 
-        return writers.boxart; 
+        if(!writers || !writers.stories) return null; 
+        return writers.stories; 
     }
 
-    async getAllBoxart(){
+    async getAllStories(){
 
         const data = await this.getData();
-        const boxarts = data.map((writers) => {
-            return writers.boxart;
+        const stories = data.map((writers) => {
+            return writers.stories;
         });
 
-        var allBoxart = [];
+        var allStories = [];
 
-        boxarts.forEach(function(element) {
-            allBoxart.push(...element);
+        stories.forEach(function(element) {
+            allStories.push(...element);
         });
-        return allBoxart;
+        return allStories;
     }
 }
 module.exports = WritersService;

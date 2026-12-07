@@ -96,31 +96,24 @@
     </div>
     <div class="container px-5 lg:px-6">
                 <div class="row mosaic  ">
-                <%# Boxart %>
-                <% if (boxart.reverse().length > 0) { %>
-                  <%for (i=0; i < boxart.length; i ++){ %>
+                <%# Stories %>
+                <% if (stories.reverse().length > 0) { %>
+                  <%for (i=0; i < stories.length; i ++){ %>
                       <div class="col">
                         <div class="pixgrid clearfix zoom">
-                          <a href="/review/<%= boxart[i] %>"><img class="w-100" src="/images/boxart/<%= boxart[i] %>_tn.jpg"></a>
+                          <a href="/review/<%= stories[i] %>"><img class="w-100" src="../../images/stories/<%= writers.shortname %>/<%= stories[i] %>.jpg"></a>
                           </div>
                       </div>
   
                   <%}%>
                 <% }  %>
-              <%# /Boxart %>
+              <%# /Stories %>
             </div>
               </div>
     </div>
   </section>
-
-
-
-
-          
-
         
-        </div>
-          </section>
+
 
 
       <%# /Writers Details %>
