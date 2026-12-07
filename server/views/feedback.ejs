@@ -2,6 +2,79 @@
 <%- include('templates/header'); -%>
 <%# /Import the header %>
 
+<div class="sub-head">
+  <div class="container">
+    <nav aria-label="Breadcrumb" class="mb-4">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a class="breadcrumb-link" href="/">Harry &amp; Hermione</a></li>
+        &middot;
+        <li class="breadcrumb-item"><a class="breadcrumb-link" href="/feedback">Feedback</a></li>
+      </ol>
+    </nav>
+    <p class="eyebrow-rule mb-4">Feedback Page</p>
+    <h1 class="display-serif fs-5xl mb-4">Give Us Feedback</h1>
+    <p class="fs-lg fg-2 mb-0" style="max-width:38rem">
+      The barn is up a single-track road with no pavement, so please do not plan
+      to walk from town in the dark.
+    </p>
+  </div>
+</div>
+
+<main id="main">
+
+
+  <!-- RSVP -->
+  <section class="section bg-1" id="rsvp">
+    <div class="container">
+      <div class="row g-7">
+        <div class="lg:col-4">
+          <p class="eyebrow-rule mb-4">Feedback</p>
+          <h2 class="display-serif section-title fs-4xl mb-5">Please give<br>your Feedback</h2>
+          <p class="fg-2 mb-5">
+            We'd love to know what you think of the site, what feature you think is missing from the site, and what you think still needs working on.<br><br>
+            Whilst we appreciate constructive feedback, please remember this website was developed by just one person, and negativity isn't going to help improve.<br><br>
+            Unwanted comments will be deleted.
+          </p>
+
+        </div>
+
+        <div class="lg:col-8">
+          <div class="rsvp">
+          <%# Feedback Form %>
+            <form data-demo-form data-bs-validate novalidate action="/feedback" method="POST">
+              <div class="row g-4 mb-5">
+                <div class="md:col-12">
+                  <div class="form-field">
+                    <label for="feedback-form-name">Name</label>
+                    <input class="form-control" id="feedback-form-name" type="text" placeholder="Enter your name" name="fbName">
+                    <div class="invalid-feedback">So we can confirm we got this.</div>
+                  </div>
+                </div>
+              </div>
+              <div class="row g-4 mb-5">
+                <div class="md:col-12">
+                  <div class="form-field">
+              <label for="feedback-form-title">Title</label>
+              <input class="form-control" id="feedback-form-title" type="text" placeholder="Title of your feedback" name="fbTitle">
+                  </div>
+                </div>
+              </div>
+              <div class="form-field mb-5">
+              <label for="feedback-form-message">Message</label>
+              <textarea class="form-control" id="feedback-form-message" type="text" placeholder="Enter your message, then hit the submit" rows="6" name="fbMessage"></textarea>
+              </div>
+
+              <button class="btn-solid theme-success btn-lg" type="submit" data-done-text="Thank you ✓">Submit</button>
+              <button class="btn-solid theme-primary btn-lg" type="submit">Clear</button>
+              <a href="/feedback#subfeedback" class="btn-solid theme-secondary btn-lg" type="submit">Read Feedback</a>
+            </form>
+            <%# /Feedback Form %>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
 <section class="feedback" id="feedback">
   <div class="container" >
     <div class="row">
@@ -68,6 +141,9 @@
     </div>
   <%# container %>
 </section>
+
+</main>
+
 <%# Import the footer %>
 <%- include('templates/footer'); -%>
 <%# /Import the footer %>
