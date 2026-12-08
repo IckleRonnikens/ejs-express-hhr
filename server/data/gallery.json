@@ -1,9 +1,20 @@
 {
   "gallery": [
     {
-    "title" : "",
-    "name": "",
-    "shortname" : "",
+    "title" : "Safe For Work",
+    "name": "safe-for-work",
+    "shortname" : "safe-for-work",
     "screenshot" : ["" , "" , "" , "" , "" , ""]
-  }]
+    },{
+    "title" : "Not Safe For Work",
+    "name": "not-safe-for-work",
+    "shortname" : "not-safe-for-work",
+    "screenshot" : ["" , "" , "" , "" , "" , ""]
+    },{
+    "title" : "Other",
+    "name": "other",
+    "shortname" : "other",
+    "screenshot" : ["" , "" , "" , "" , "" , ""]
+    }
+  ]
 }

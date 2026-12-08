@@ -2,23 +2,49 @@
 <%- include('../../templates/header'); -%>
 <%#/Import the header%>
 
-<section class="gallery" id="gallery">
+<div class="sub-head">
   <div class="container">
-    <h1>Gallery</h1><hr />
+    <nav aria-label="Breadcrumb" class="mb-4">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a class="breadcrumb-link" href="/">Harry &amp; Hermione</a></li>
+        &middot;
+        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/fanart">Fanart</a></li>
+        &middot;
+        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/fanart/gallery">Gallery</a></li>
+      </ol>
+    </nav>
+    <p class="eyebrow-rule mb-4">Gallery Page</p>
+    <h1 class="display-serif fs-5xl mb-4">Gallery</h1>
+    <p class="fs-lg fg-2 mb-0" style="max-width:38rem">
+      A comprehensive gallery of other Harry and Hermione artworks, both safe for work and not safe for work, involving artists that are not necessarily known.
+    </p>
+  </div>
+</div>
 
-      <div class="row"> 
-        <%# Gallery List Loop %>
-          <% gallerylist.reverse().forEach(function(item) { %>
-            <div class="col-sm-2 mb-4 ">
-              <a href="/gallery/<%= item.shortname %>">
-                    <img class="w-100" src="/images/boxart/<%= item.shortname %>.jpg" alt="Photo of <%= item.shortname %>">
-                </a>
-              </div>
-              <%  }); %>
-              <%# / Gallery List Loop %>
-            </div>
+<main id="main">
+<div class="container">
+<div class="content-wrapper">
+<%# Gallery List Loop %>
+<% gallerylist.forEach(function(item) { %>
+  <div class="news-card">
+    <a href="/fanart/gallery/<%= item.shortname %>" class="news-card__card-link"></a>
+    <img src="/images/gallery/<%= item.shortname %>.jpg" alt="" class="news-card__image">
+    <div class="news-card__text-wrapper">
+      <h2 class="news-card__title"><%= item.title %></h2>
+      <div class="news-card__post-date"><%= item.number %> Gallery</div>
+      <div class="news-card__details-wrapper">
+        <p class="news-card__excerpt"><%= item.summary %></p>
+        <a href="/fanart/gallery/<%= item.shortname %>" class="news-card__read-more">View Art <i class="fas fa-long-arrow-alt-right"></i></a>
+      </div>
     </div>
-  </section>
+  </div>
+<%  }); %>
+<%# / Artists List Loop %>
+</div>
+</div>
+</main>
+
+
 
 <%#Import the footer%>
 <%- include('../../templates/footer'); -%>
