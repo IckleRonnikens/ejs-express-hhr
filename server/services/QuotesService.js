@@ -21,7 +21,13 @@ class QuotesService {
     async getNames(){
         const data = await this.getData();
         return data.map((quotes) => {
-            return {name:quotes.name, shortname: quotes.shortname};
+            return {
+            title: quotes.title,
+            name: quotes.name,
+            shortname: quotes.shortname,
+            summary: quotes.summary,
+            description: quotes.description,
+            };
         });
 
     }
@@ -29,14 +35,26 @@ class QuotesService {
     async getList(){
         const data = await this.getData();
         return data.map((quotes) => {
-            return {name:quotes.name, shortname: quotes.shortname, title: quotes.title, summary: quotes.summary};
+            return {
+            title: quotes.title,
+            name: quotes.name,
+            shortname: quotes.shortname,
+            summary: quotes.summary,
+            description: quotes.description,
+            };
         });
     }
 
     async getListShort(){
         const data = await this.getData();
         return data.map((quotes) => {
-            return {name:quotes.name, shortname: quotes.shortname, title: quotes.title};
+            return {
+            title: quotes.title,
+            name: quotes.name,
+            shortname: quotes.shortname,
+            summary: quotes.summary,
+            description: quotes.description,
+            };
         });
     }
 
@@ -51,34 +69,35 @@ class QuotesService {
             title: quotes.title,
             name: quotes.name,
             shortname: quotes.shortname,
+            summary: quotes.summary,
             description: quotes.description,
         }
     }
 
-    async getQuotesForQuotes(shortname){
+    async getTextForQuotes(shortname){
         const data = await this.getData();
         const quotes = data.find((quotes) => {
             return quotes.shortname === shortname;
         });
 
-        if(!quotes || !quotes.quotes) return null; 
-        return quotes.quotes; 
+        if(!quotes || !quotes.text) return null; 
+        return quotes.text; 
     }
 
-    async getAllQuotes(){
+    async getAllText(){
 
         const data = await this.getData();
-        const quotes = data.map((quotes) => {
-            return quotes.quotes;
+        const text = data.map((quotes) => {
+            return quotes.text;
         });
 
-        var allQuotes = [];
+        var allText = [];
 
-        quotes.forEach(function(element) {
-            allQuotes.push(...element);
+        text.forEach(function(element) {
+            allText.push(...element);
         });
         
-        return allQuotes;
+        return allText;
     }
 }
 

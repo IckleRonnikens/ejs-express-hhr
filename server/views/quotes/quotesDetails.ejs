@@ -2,30 +2,58 @@
 <%- include('../templates/header'); -%>
 <%# /Import the header%>
 
-<section class="gallerydetail" id="gallerydetail">
+
+<%# Quotes Details %>
+<div class="sub-head">
   <div class="container">
+    <nav aria-label="Breadcrumb" class="mb-4">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a class="breadcrumb-link" href="/">Harry &amp; Hermione</a></li>
+        &middot;
+        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/quotes">Quotes</a></li>
+        &middot;
+        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/quotes/<%= quotes.shortname %>"><%= quotes.title %></a></li>
+      </ol>
+    </nav>
+    <p class="eyebrow-rule mb-4">Quotes Page</p>
+    <h1 class="display-serif fs-5xl mb-4"><%= quotes.title %></h1>
+    <p class="fs-lg fg-2 mb-0" style="max-width:38rem">
+      <%= quotes.summary %>
+    </p>
+  </div>
+</div>
 
-    <%# Quotes Details %>
-      <h1><%= quotes.title %></h1><hr />
-      <div class="pixgrid clearfix ">
 
-        <div class="row">
-          <%# Quotes %>
-            <% if (quotes.length > 0) { %>
-              <%for (i=0; i < quotes.length; i ++){ %>
-                <div class="col-2">
-                    <img class="w-100 " src="/images/gallery/<%= quotes.shortname %>/<%= quotes[i] %>_tn.jpg">
-                    <p><%= quotes.text %></p>
-                </div>
+<main id="main">
+  <section class="section">
+    <div class="container">
+      <div class="row">
+        <div class="lg:col-7">
+          <div class="prose">
+            <p class="fg-2">
+          <%# Text %>
+            <% if (text.length > 0) { %>
+              <%for (i=0; i < text.length; i ++){ %>
+                    <p><%= text[i] %></p>
               <%}%>
             <% }  %>
-          <%# /Quotes %>
+          <%# /Text %>
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-5">
+          <div class="rsvp">
+              <img src="" />
+          </div>
         </div>
       </div>
-
+    </div>
+  </section>
+</main>
     <%# /Quotes Details %>
-  </div>
-</section>
+
+
 
 <%# Import the footer %>
 <%- include('../templates/footer'); -%>

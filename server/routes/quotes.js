@@ -19,7 +19,7 @@ module.exports = (param) => {
         try {
             const promises = []; 
             promises.push(quotesService.getQuotes(req.params.name)); 
-            promises.push(quotesService.getQuotesForQuotes(req.params.name)); 
+            promises.push(quotesService.getTextForQuotes(req.params.name)); 
             const result = await Promise.all(promises) 
 
             if(!result[0]){
@@ -29,7 +29,7 @@ module.exports = (param) => {
             return res.render('quotes/quotesDetails', {
                 page: req.params.name, 
                 quotes: result[0],
-                quotes: result[1],
+                text: result[1],
             });
         }catch (err){
             return next(err);

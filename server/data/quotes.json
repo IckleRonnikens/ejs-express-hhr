@@ -1,280 +1,47 @@
 {
   "quotes": [
     {
-      "shortname": "philosophers-stone",
-      "title": "The Philosopher's Stone",
-      "year": 1997,
-      "quotes": [
-        {
-          "id": 1,
-          "text": "“Harry Potter,” said Harry. “Are you really?” said Hermione. “I know all about you, of course — I got a few extra books for background reading, and you’re in Modern Magical History and The Rise and Fall of the Dark Arts and Great Wizarding Events of the Twentieth Century.” “ Am I?” Said Harry, feeling dazed. “Goodness, didn’t you know, I’d have found out everything I could if it was me,” said Hermione."
-        },
-        {
-          "id": 2,
-          "text": "I don't know. I think Hermione does, though, why don't you try her?"
-        },
-        {
-          "id": 3,
-          "text": "Hermione! They said together."
-        },
-        {
-          "id": 4,
-          "text": "Come on, run, run! Harry yelled at Hermione."
-        },
-        {
-          "id": 5,
-          "text": "But from that moment on, Hermione Granger became their friend."
-        },
-        {
-          "id": 6,
-          "text": "It was really lucky that Harry now had Hermione as a friend."
-        },
-        {
-          "id": 7,
-          "text": "Don't play, said Hermione at once."
-        },
-        {
-          "id": 8,
-          "text": "Just as long as we're not wiping you off the pitch."
-        },
-        {
-          "id": 9,
-          "text": "Come on, Harry! Hermione screamed."
-        },
-        {
-          "id": 10,
-          "text": "Harry and Hermione walked back to the castle."
-        },
-        {
-          "id": 11,
-          "text": "How do you think you'd get to the Stone without us?"
-        },
-        {
-          "id": 12,
-          "text": "Hermione's lip trembled and she suddenly dashed at Harry and threw her arms around him."
-        },
-        {
-          "id": 13,
-          "text": "Books! And cleverness! There are more important things. Friendship and bravery and... oh Harry... be careful!"
-        }
-      ]
-    },
-    {
-      "shortname": "chamber-of-secrets",
-      "title": "The Chamber of Secrets",
-      "year": 1998,
-      "quotes": [
-        {
-          "id": 1,
-          "text": "More than anything else at Hogwarts, Harry missed his best friends, Ron Weasley and Hermione Granger."
-        },
-        {
-          "id": 2,
-          "text": "Thinking about Hermione was painful."
-        },
-        {
-          "id": 3,
-          "text": "I've been really worried and if Harry is all right, will you please let me know at once."
-        },
-        {
-          "id": 4,
-          "text": "Harry automatically moved towards Hermione."
-        },
-        {
-          "id": 5,
-          "text": "You gave us such a fright. Come in. How's your arm?"
-        },
-        {
-          "id": 6,
-          "text": "If we're going to do it, I say it should be tonight."
-        },
-        {
-          "id": 7,
-          "text": "Harry and Ron went to visit her every evening."
-        },
-        {
-          "id": 8,
-          "text": "But Harry could tell from the arrested look on Hermione's face that she was thinking what he was thinking."
-        },
-        {
-          "id": 9,
-          "text": "Harry wasn't looking at Hermione's face. He was more interested in her right hand."
-        },
-        {
-          "id": 10,
-          "text": "It was as though somebody had just flicked a light on in his brain."
-        },
-        {
-          "id": 11,
-          "text": "My friend Hermione should be awake by now."
-        },
-        {
-          "id": 12,
-          "text": "Hermione running towards him, screaming: You solved it! You solved it!"
-        },
-        {
-          "id": 13,
-          "text": "Call me at the Dursleys, OK? I can't stand another two months with only Dudley to talk to."
-        }
-      ]
-    },
-    {
-      "shortname": "prisoner-of-azkaban",
-      "title": "The Prisoner of Azkaban",
-      "year": 1999,
-      "quotes": [
-        {
-          "id": 1,
-          "text": "Inside this, too, there was a wrapped present, a card and a letter, this time from Hermione."
-        },
-        {
-          "id": 2,
-          "text": "Love from Hermione."
-        },
-        {
-          "id": 3,
-          "text": "Wow, Hermione!"
-        },
-        {
-          "id": 4,
-          "text": "Oh, Harry... you'll have to be really, really careful."
-        },
-        {
-          "id": 5,
-          "text": "Are you sure you're OK, Harry?"
-        },
-        {
-          "id": 6,
-          "text": "Hermione laughed. Harry felt a bit better."
-        },
-        {
-          "id": 7,
-          "text": "Hermione seemed to read his mind."
-        },
-        {
-          "id": 8,
-          "text": "I've had an idea, Harry! Give me your glasses, quick!"
-        },
-        {
-          "id": 9,
-          "text": "Hermione's spell had done the trick."
-        },
-        {
-          "id": 10,
-          "text": "Hermione only left Harry's bedside at night."
-        },
-        {
-          "id": 11,
-          "text": "They were doing it to keep him company, and he was very grateful."
-        },
-        {
-          "id": 12,
-          "text": "Please be sensible. Don't put yourself in danger."
-        },
-        {
-          "id": 13,
-          "text": "Can I sit down, then? Harry asked Hermione."
-        },
-        {
-          "id": 14,
-          "text": "Harry, you're going to be fine."
-        },
-        {
-          "id": 15,
-          "text": "Hermione's grip on Harry's arm was so tight he was losing feeling in his fingers."
-        },
-        {
-          "id": 16,
-          "text": "Harry, come here, she said urgently."
-        },
-        {
-          "id": 17,
-          "text": "She had thrown the chain around his neck, too."
-        },
-        {
-          "id": 18,
-          "text": "We've gone back in time."
-        },
-        {
-          "id": 19,
-          "text": "We're going to save Buckbeak!"
-        },
-        {
-          "id": 20,
-          "text": "You'd better hold on to me."
-        },
-        {
-          "id": 21,
-          "text": "Hermione was holding Harry very tightly around the waist."
-        }
-      ]
-    },
-    {
-      "shortname": "goblet-of-fire",
-      "title": "The Goblet of Fire",
-      "year": 2000,
-      "quotes": [
-        {
-          "id": 1,
-          "text": "Your scar hurt? Harry, that's really serious."
-        },
-        {
-          "id": 2,
-          "text": "Have you had a good summer, Harry?"
-        },
-        {
-          "id": 3,
-          "text": "Hermione's a witch, Harry snarled."
-        },
-        {
-          "id": 4,
-          "text": "Ignore it. Just ignore it, Harry."
-        },
-        {
-          "id": 5,
-          "text": "Want to go for a walk?"
-        },
-        {
-          "id": 6,
-          "text": "Hermione accepted his story without question."
-        },
-        {
-          "id": 7,
-          "text": "Write to Sirius."
-        },
-        {
-          "id": 8,
-          "text": "That's not funny. That's not funny at all."
-        },
-        {
-          "id": 9,
-          "text": "People keep looking at me now, said Hermione."
-        },
-        {
-          "id": 10,
-          "text": "Let's just try and keep you alive until Tuesday evening."
-        },
-        {
-          "id": 11,
-          "text": "Hermione, I need you to help me."
-        },
-        {
-          "id": 12,
-          "text": "What d'you think I've been trying to do, Harry?"
-        },
-        {
-          "id": 13,
-          "text": "Harry, I really think you've got it."
-        },
-        {
-          "id": 14,
-          "text": "Good luck, Harry. You'll be fine."
-        },
-        {
-          "id": 15,
-          "text": "Harry, you were brilliant!"
-        }
-      ]
+    "title" : "Philosophers Stone",
+    "name": "philosophers-stone",
+    "shortname" : "philosophers-stone",
+    "summary" : "Follow Harry Potter's first year at Hogwarts as he discovers that he is a wizard and begins his formal wizarding education.",
+    "text" : ["“Harry Potter,” said Harry. “Are you really?” said Hermione. “I know all about you, of course — I got a few extra books for background reading, and you’re in Modern Magical History and The Rise and Fall of the Dark Arts and Great Wizarding Events of the Twentieth Century.” “ Am I?” Said Harry, feeling dazed. “Goodness, didn’t you know, I’d have found out everything I could if it was me,” said Hermione." , "" , "" , "" , "" , ""]
+    },{
+    "title" : "Chamber of Secrets",
+    "name": "chamber-of-secrets",
+    "shortname" : "chamber-of-secrets",
+    "summary" : "chamber-of-secrets",
+    "text" : ["" , "" , "" , "" , "" , ""]
+    },{
+    "title" : "Prisoner of Azkaban",
+    "name": "prisoner-of-azkaban",
+    "shortname" : "prisoner-of-azkaban",
+    "summary" : "prisoner-of-azkaban",
+    "text" : ["" , "" , "" , "" , "" , ""]
+    },{
+    "title" : "Goblet of Fire",
+    "name": "goblet-of-fire",
+    "shortname" : "goblet-of-fire",
+    "summary" : "goblet-of-fire",
+    "text" : ["" , "" , "" , "" , "" , ""]
+    },{
+    "title" : "Order of the Phoenix",
+    "name": "order-of-the-phoenix",
+    "shortname" : "order-of-the-phoenix",
+    "summary" : "order-of-the-phoenix",
+    "text" : ["" , "" , "" , "" , "" , ""]
+    },{
+    "title" : "Half-Blood Prince",
+    "name": "half-blood-prince",
+    "shortname" : "half-blood-prince",
+    "summary" : "half-blood-prince",
+    "text" : ["" , "" , "" , "" , "" , ""]
+    },{
+    "title" : "Deathly Hallows",
+    "name": "deathly-hallows",
+    "shortname" : "deathly-hallows",
+    "summary" : "deathly-hallows",
+    "text" : ["" , "" , "" , "" , "" , ""]
     }
   ]
 }

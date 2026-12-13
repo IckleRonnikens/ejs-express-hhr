@@ -125,7 +125,7 @@ module.exports = (param) => {
                         quoteText.toLowerCase().includes(query)
                     ) {
                         results.push({
-                            type: 'Quote',
+                            type: 'Quotes',
                             title: quoteText.substring(0, 80),
                             excerpt: quoteText,
                             url: '/quotes'
