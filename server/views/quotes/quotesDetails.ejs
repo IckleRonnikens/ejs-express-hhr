@@ -1,0 +1,32 @@
+<%# Import the header%>
+<%- include('../templates/header'); -%>
+<%# /Import the header%>
+
+<section class="gallerydetail" id="gallerydetail">
+  <div class="container">
+
+    <%# Quotes Details %>
+      <h1><%= quotes.title %></h1><hr />
+      <div class="pixgrid clearfix ">
+
+        <div class="row">
+          <%# Quotes %>
+            <% if (quotes.length > 0) { %>
+              <%for (i=0; i < quotes.length; i ++){ %>
+                <div class="col-2">
+                    <img class="w-100 " src="/images/gallery/<%= quotes.shortname %>/<%= quotes[i] %>_tn.jpg">
+                    <p><%= quotes.text %></p>
+                </div>
+              <%}%>
+            <% }  %>
+          <%# /Quotes %>
+        </div>
+      </div>
+
+    <%# /Quotes Details %>
+  </div>
+</section>
+
+<%# Import the footer %>
+<%- include('../templates/footer'); -%>
+<%# /Import the footer %>

@@ -11,41 +11,38 @@
         <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/quotes">Quotes</a></li>
       </ol>
     </nav>
-    <p class="eyebrow-rule mb-4">Quotes</p>
-    <h1 class="display-serif fs-5xl mb-4">Quotes Page</h1>
+    <p class="eyebrow-rule mb-4">Quotes Page</p>
+    <h1 class="display-serif fs-5xl mb-4">Gallery</h1>
     <p class="fs-lg fg-2 mb-0" style="max-width:38rem">
-      This H/Hr quote collection was compiled by Users @Crazy and @Indo_Carib over at the HMS Harmony discord group. You can find the discord here: <a href="https://discord.gg/zeU6XHbtrJ" target="_blank">Link</a>.
+      A comprehensive gallery of other Harry and Hermione artworks, both safe for work and not safe for work, involving artists that are not necessarily known.
     </p>
   </div>
 </div>
 
 <main id="main">
-  <section class="section">
-    <div class="container">
-      <div class="row ">
-        <div class="lg:col-12">
-            <p class="fg-2">
-              The quotes here are not explicitly romantic quotes, but they are quotes that contribute to our understanding of Harry and Hermione as people, their interactions with each other, the depth of their connection, the strength of their bond, and their overall relationship which shone in every moment, big or small. Canon is full to the brim with moments that showcase Harry and Hermione’s relationship, strong friendship, and foundation of trust, love, and understanding that belongs only to them. 
-            </p>
-            <p class="fg-2">
-              These quotes are the wood and nails that built the ship H.M.S. Harmony. 
-            </p><br>
-        </div>
+<div class="container">
+<div class="content-wrapper">
+<%# Quotes List Loop %>
+<% quoteslist.forEach(function(item) { %>
+  <div class="news-card">
+    <a href="/quotes/<%= item.shortname %>" class="news-card__card-link"></a>
+    <img src="/images/quotes/<%= item.shortname %>.jpg" alt="" class="news-card__image">
+    <div class="news-card__text-wrapper">
+      <h2 class="news-card__title"><%= item.title %></h2>
+      <div class="news-card__post-date"><%= item.number %> Quotes</div>
+      <div class="news-card__details-wrapper">
+        <p class="news-card__excerpt"><%= item.summary %></p>
+        <a href="/quotes/<%= item.shortname %>" class="news-card__read-more">View Art <i class="fas fa-long-arrow-alt-right"></i></a>
       </div>
     </div>
-    <div class="container px-5 lg:px-6">
-      <div class="mosaic">
-        <a href="/quotes/philosophers-stone"><div class="ph"><img src="../images/quotespage/ps.jpg" alt="Philosopher's Stone" width="900" height="900" loading="lazy"></div></a>
-        <a href="/quotes/chamber-of-secrets"><div class="ph"><img src="./images/quotespage/cos.jpg" alt="Chamber of Secrets" width="600" height="600" loading="lazy"></div></a>
-        <a href="/quotes/prisoner-of-azkaban"><div class="ph"><img src="./images/quotespage/poa.jpg" alt="Prisoner of Azkaban" width="600" height="600" loading="lazy"></div></a>
-        <a href="/quotes/goblet-of-fire"><div class="ph"><img src="./images/quotespage/gof.jpg" alt="Goblet of Fire" width="600" height="600" loading="lazy"></div></a>
-        <a href="/quotes/order-of-the-phoenix"><div class="ph"><img src="./images/quotespage/ootp.jpg" alt="Order of the Phoenix" width="600" height="600" loading="lazy"></div></a>
-        <a href="/quotes/half-blood-prince"><div class="ph"><img src="./images/quotespage/hbp.jpg" alt="Half-Blood Prince" width="600" height="600" loading="lazy"></div></a>
-        <a href="/quotes/deathly-hallows"><div class="ph"><img src="./images/quotespage/dh.jpg" alt="Deathly Hallows" width="600" height="600" loading="lazy"></div></a>
-      </div>
-    </div>
-  </section>
+  </div>
+<%  }); %>
+<%# / Quotes List Loop %>
+</div>
+</div>
 </main>
+
+
 
 <%#Import the footer%>
 <%- include('../templates/footer'); -%>

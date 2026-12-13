@@ -1,7 +1,6 @@
 const express = require('express');
 const router = express.Router();
 
-
 module.exports = (param) => {
     const { quotesService } = param;
 
@@ -14,69 +13,30 @@ module.exports = (param) => {
         });
     });
 
-    router.get('/philosophers-stone', async (req, res, next) => {
-        const quoteslist = await quotesService.getList();
+ 
+    router.get('/:name', async(req, res, next) => {
 
-        return res.render('quotes/philosophers-stone/index', {
-            page: 'Philosophers Stone',
-            quoteslist
-        });
+        try {
+            const promises = []; 
+            promises.push(quotesService.getQuotes(req.params.name)); 
+            promises.push(quotesService.getQuotesForQuotes(req.params.name)); 
+            const result = await Promise.all(promises) 
+
+            if(!result[0]){
+                return next();
+            }
+
+            return res.render('quotes/quotesDetails', {
+                page: req.params.name, 
+                quotes: result[0],
+                quotes: result[1],
+            });
+        }catch (err){
+            return next(err);
+        }
+        
     });
 
-    router.get('/chamber-of-secrets', async (req, res, next) => {
-        const quoteslist = await quotesService.getList();
-
-        return res.render('quotes/chamber-of-secrets/index', {
-            page: 'Chamber of Secrets',
-            quoteslist
-        });
-    });
-
-    router.get('/prisoner-of-azkaban', async (req, res, next) => {
-        const quoteslist = await quotesService.getList();
-
-        return res.render('quotes/prisoner-of-azkaban/index', {
-            page: 'Prisoner of Azkaban',
-            quoteslist
-        });
-    });
-
-    router.get('/goblet-of-fire', async (req, res, next) => {
-        const quoteslist = await quotesService.getList();
-
-        return res.render('quotes/goblet-of-fire/index', {
-            page: 'Goblet of Fire',
-            quoteslist
-        });
-    });
-
-    router.get('/order-of-the-phoenix', async (req, res, next) => {
-        const quoteslist = await quotesService.getList();
-
-        return res.render('quotes/order-of-the-phoenix/index', {
-            page: 'Order of the Phoenix',
-            quoteslist
-        });
-    });
-
-    router.get('/half-blood-prince', async (req, res, next) => {
-        const quoteslist = await quotesService.getList();
-
-        return res.render('quotes/half-blood-prince/index', {
-            page: 'Half-Blood Prince',
-            quoteslist
-        });
-    });
-
-    router.get('/deathly-hallows', async (req, res, next) => {
-        const quoteslist = await quotesService.getList();
-
-        return res.render('quotes/deathly-hallows/index', {
-            page: 'Deathly Hallows',
-            quoteslist
-        });
-    });
-
-
-    return router;
+    return router; 
 };
+
