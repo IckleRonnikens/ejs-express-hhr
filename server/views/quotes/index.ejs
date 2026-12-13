@@ -12,9 +12,11 @@
       </ol>
     </nav>
     <p class="eyebrow-rule mb-4">Quotes Page</p>
-    <h1 class="display-serif fs-5xl mb-4">Gallery</h1>
+    <h1 class="display-serif fs-5xl mb-4">Harry and Hermione Quotes</h1>
     <p class="fs-lg fg-2 mb-0" style="max-width:38rem">
-      A comprehensive gallery of other Harry and Hermione artworks, both safe for work and not safe for work, involving artists that are not necessarily known.
+     This H/Hr quote collection was compiled by Users @Crazy and @Indo_Carib over at the HMS Harmony discord group.
+    <br>
+     You can find the discord here: <a href="https://discord.gg/zeU6XHbtrJ" target="_blank">Link</a>
     </p>
   </div>
 </div>
@@ -22,11 +24,16 @@
 <main id="main">
 <div class="container">
 <div class="content-wrapper">
+     
+<p>The quotes here are not explicitly romantic quotes, but they are quotes that contribute to our understanding of Harry and Hermione as people, their interactions with each other, the depth of their connection, the strength of their bond, and their overall relationship which shone in every moment, big or small. Canon is full to the brim with moments that showcase Harry and Hermione’s relationship, strong friendship, and foundation of trust, love, and understanding that belongs only to them. 
+
+These quotes are the wood and nails that built the ship H.M.S. Harmony. 
+</p>
 <%# Quotes List Loop %>
 <% quoteslist.forEach(function(item) { %>
   <div class="news-card">
     <a href="/quotes/<%= item.shortname %>" class="news-card__card-link"></a>
-    <img src="/images/quotes/<%= item.shortname %>.jpg" alt="" class="news-card__image">
+    <img src="/images/quotespage/<%= item.shortname %>.jpg" alt="" class="news-card__image">
     <div class="news-card__text-wrapper">
       <h2 class="news-card__title"><%= item.title %></h2>
       <div class="news-card__post-date"><%= item.number %> Quotes</div>
