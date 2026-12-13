@@ -17,6 +17,7 @@ const feedbackRoutes = require('./feedback');
 
 const quotesRoutes = require('./quotes');
 const searchRoutes = require('./search');
+const searchApiRoute = require('./api/search');
 
 
 const router = express.Router();
@@ -51,6 +52,7 @@ module.exports = (param) => {
 
     router.use('/quotes', quotesRoutes(param));
     router.use('/search', searchRoutes(param));
+    router.use('/api/search', searchApiRoute(param));
 
     return router;
 };

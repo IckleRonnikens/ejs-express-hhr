@@ -8,41 +8,131 @@
       <ol class="breadcrumb mb-0">
         <li class="breadcrumb-item"><a class="breadcrumb-link" href="/">Harry &amp; Hermione</a></li>
         &middot;
-        <li class="breadcrumb-item active" aria-current="page"><a class="breadcrumb-link" href="/search">Search</a></li>
+        <li class="breadcrumb-item"><a class="breadcrumb-link" href="/search">Search</a></li>
       </ol>
     </nav>
     <p class="eyebrow-rule mb-4">Search Page</p>
-    <h1 class="display-serif fs-5xl mb-4">Search Results</h1>
+    <h1 class="display-serif fs-5xl mb-4">Search</h1>
+    <p class="fs-lg fg-2 mb-0" >
+        <input
+            type="search"
+            id="searchInput"
+            class="form-control mb-4"
+            placeholder="Search writers, artists, blogs, fanfiction and fanart..."
+            />
 
+    </p>
   </div>
 </div>
+
 
 <main id="main">
   <section class="section">
     <div class="container">
-      <div class="row g-7">
-        <div class="lg:col-7">
-          <div class="prose">
-            <% if(results && results.length > 0){ %>
-            <h2 class="display-serif section-title fs-2xl mb-4">
-                Found <%= results.length %> result(s)
-            </h2>
-            <% results.forEach(result => { %>
-            <a href="<%= result.url %>">
-            <div class="spec-row"><span class="fg-3 fs-sm"><%= result.title %></span><span class="fs-sm text-end">(<%= result.type %>)</span></div>
-            </a>
-            <p class="fg-2">
-                <%= result.excerpt %>
+      <div class="row">
+        <div class="lg:col-12">
+            <h2 class="display-serif section-title fs-2xl mb-4">Results</h2>
+            <p class="fg-2" id="resultCount">
+                <div id="results"></div>
             </p>
-            <% }) %>
-            
-            <% } else if(query){ %>
-            <p>
-                No results found for "<%= query %>"
-            </p>
-        <% } %>
-
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
+
+<script>
+
+let allContent = [];
+
+const searchInput = document.getElementById('searchInput');
+const resultsContainer = document.getElementById('results');
+const resultCount = document.getElementById('resultCount');
+
+function renderResults(items) {
+
+    resultCount.textContent =
+        `${items.length} result(s)`;
+
+    resultsContainer.innerHTML = items.map(item => `
+
+        <div class="row mb-5">
+
+            <div class="lg-col:4">
+                <span>${item.title}</span>
+                <span>${item.type}</span>
+            </div>
+
+            <p>
+                ${item.description}
+            </p>
+
+            <a href="${item.url}">
+                View →
+            </a>
+
+        </div>
+
+    `).join('');
+
+}
+
+async function initialiseSearch() {
+
+    try {
+
+        const response =
+            await fetch('/api/search');
+
+        allContent =
+            await response.json();
+
+        renderResults(allContent);
+
+    } catch(error) {
+
+        console.error(error);
+
+        resultsContainer.innerHTML =
+            '<p>Failed to load content.</p>';
+
+    }
+
+}
+
+searchInput.addEventListener('input', () => {
+
+    const term =
+        searchInput.value.toLowerCase().trim();
+
+    if (!term) {
+
+        renderResults(allContent);
+        return;
+
+    }
+
+const filtered = allContent.filter(item => {
+
+    const title = (item.title || '').toLowerCase();
+    const description = (item.description || '').toLowerCase();
+    const type = (item.type || '').toLowerCase();
+
+    return (
+        title.includes(term) ||
+        description.includes(term) ||
+        type.includes(term)
+    );
+
+});
+
+    renderResults(filtered);
+
+});
+
+initialiseSearch();
+
+</script>
 
 
 <%#Import the footer%>
